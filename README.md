@@ -7,9 +7,6 @@ Simple tool to scrape drug interactions from DrugBank.
 - `drug_scraper.py` - Main scraper
 - `config.py` - Headers and settings  
 - `requirements.txt` - Dependencies
-- `batch_scraper.py` - Legacy batch scraper
-- `bri.py` - Legacy single drug scraper
-- `cleanup_csv.py` - Legacy CSV cleaner
 
 ## Usage
 
