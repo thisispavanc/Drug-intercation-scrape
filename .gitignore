@@ -1,0 +1,19 @@
+# Legacy files (keep local, don't push)
+batch_scraper.py
+bri.py
+cleanup_csv.py
+
+# Data directories
+interactions/
+drug interaction/
+*.zip
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+.env
+
+# OS
+.DS_Store
